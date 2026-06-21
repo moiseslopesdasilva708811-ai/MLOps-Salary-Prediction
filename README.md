@@ -58,3 +58,4 @@ Descrição   | Cargo   |
 
    `python3 manage.py migrate`
   
+"# MLOps-Salary-Prediction" 
